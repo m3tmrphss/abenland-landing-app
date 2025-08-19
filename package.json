@@ -1,0 +1,16 @@
+{
+  "name": "visma-app",
+  "version": "1.0.0",
+  "description": "HELLO",
+  "license": "ISC",
+  "author": "kutor1",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "stylesBuild": "sass --watch src/styles/scss/main.scss src/styles/index.css"
+  },
+  "dependencies": {
+    "sass": "^1.90.0"
+  }
+}
